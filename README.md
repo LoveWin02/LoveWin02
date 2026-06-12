@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**LoveWin02/LoveWin02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full Stack Web & Mobile App Developer.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I am a developer who loves coding and turning ideas into clean, functional code across web and mobile platforms. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Creating interactive web applications using HTML, CSS, JavaScript, React, and Next.js.
+- 📱 Developing native mobile experiences using the Expo ecosystem and React Native.
+- 🎨 Styling interfaces rapidly and cleanly with utility-first frameworks like Tailwind CSS and NativeWind.
+- 🛠️ Maintaining clean version control tracks and reliable workflows through Git and GitHub.
+
+## 🛠️ Tech Stack
+- **Core Web:** HTML5, CSS3, JavaScript (ES6+)
+- **Web Frameworks:** React, Next.js
+- **Mobile Development:** React Native, Expo
+- **Styling Engines:** Tailwind CSS, NativeWind
+- **Version Control:** Git & GitHub
+
+## 📬 Contact Me
+- LinkedIn: [www.linkedin.com/in/winlove-esmeña-6ba937415]
